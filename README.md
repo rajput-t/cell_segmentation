@@ -153,3 +153,7 @@ outputs/bbbc038_tuning/              results of the two tuning tests
 
 BBBC038 is from the [Broad Bioimage Benchmark Collection](https://bbbc.broadinstitute.org/BBBC038)
 and is in the public domain (CC0). It is not included in this repo.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The BBBC038 images are separate and in the public domain (CC0).
